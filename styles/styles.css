@@ -1,0 +1,206 @@
+* {
+  margin: 0;
+  padding: 0;
+  outline: 0;
+  box-sizing: border-box;
+}
+
+/* Todos los elementos contenedores están coloreados
+para poder visualizar as caixas e detectar problemas */
+
+html {
+  font-size: 16px;
+  width: 100%;
+  scroll-behavior: smooth;
+}
+
+:root {
+  --card1-color: rgb(245, 42, 42);
+  --card2-color: rgb(127, 127, 223);
+  --card3-color: rgb(136, 136, 62);
+  --card4-color: rgb(119, 194, 255);
+  --card5-color: rgb(119, 194, 255);
+}
+
+/* Fuente predeterminada de ejercicio */
+@font-face {
+  font-family: fp;
+  src: url(../styles/fonts/Poppins-Regular.ttf);
+}
+@font-face {
+  font-family: fpb;
+  src: url(../styles/fonts/Poppins-SemiBold.ttf);
+}
+
+/* Imagen de fondo que se adapta o alto da pantalla */
+body {
+  background-color: rgb(25, 25, 28, 0.08);
+  background: url(../assets/img/Gozo25-fondo.png);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+body,
+input,
+button {
+  color: beige;
+  font-family: fp;
+}
+
+button {
+  cursor: pointer;
+}
+
+.logo__img {
+  width: 144px;
+  height: 48px;
+}
+
+.header {
+  height: 149px;
+  width: 100vw;
+  background-color: rgba(44, 202, 20, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 36px 150px;
+}
+
+.notif__btn {
+  display: flex;
+  justify-content: space-between;
+  gap: 28px;
+  width: 226px;
+  border: 1px solid rgba(255, 255, 255, 1);
+  padding: 24px 48px;
+}
+
+.p__avisa {
+  color: rgba(255, 255, 255, 0.5);
+  font-family: fp;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.bell {
+  width: 22px;
+  height: 24px;
+}
+
+.main {
+  padding: 0 150px;
+  margin-top: 36px;
+}
+
+.hero {
+  align-items: center;
+  width: 1572px;
+  height: 648px;
+  display: flex;
+  justify-content: space-around;
+  padding: 12px 84px;
+}
+
+.poster {
+  width: 464px;
+  height: 648px;
+}
+
+.hero__title {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.hero__text {
+  width: 603px;
+  height: 24px;
+  color: rgba(173, 173, 173, 1);
+  font-family: fp;
+  font-size: 14px;
+  font-weight: 400;
+  text-align: center;
+  line-height: 24px;
+}
+
+.hero__anounce {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 800px;
+  height: 480px;
+  padding: 0 84px;
+}
+
+.hero__h1 {
+  width: 634px;
+  height: 100px;
+  color: rgba(255, 255, 255, 1);
+  font-family: fpb;
+  font-size: 85px;
+  font-weight: 600;
+  letter-spacing: -1, 7px;
+  text-align: center;
+  line-height: 100px;
+}
+
+.hero__btn {
+  width: 300px;
+  height: 48px;
+  background-color: aqua;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.countdown__cont {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 32px;
+  background-color: chartreuse;
+  padding: 12px 24px;
+}
+
+.p__time {
+  width: 72px;
+  height: 90px;
+  color: rgba(255, 255, 255, 1);
+  background-color: crimson;
+  font-family: fpb;
+  font-size: 60px;
+  font-weight: 700;
+  text-align: center;
+}
+
+.p__letras {
+  display: flex;
+  justify-content: center;
+  width: 44px;
+  height: 30px;
+  color: rgba(255, 255, 255, 1);
+  font-family: fp;
+  font-size: 20px;
+  font-weight: 400;
+  text-align: center;
+}
+
+.timer__box {
+  width: 96px;
+  height: 192px;
+  background-color: rgba(255, 255, 255, 0);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+  align-items: center;
+  padding: 48px 64px;
+  gap: 20px;
+}
+
+.poster {
+  margin-right: 198px;
+}
